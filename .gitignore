@@ -1,0 +1,21 @@
+# Environments
+venv/
+env/
+.env
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Models and Data Cache (optional, but good practice)
+# data/
+# models/
+*.joblib
+.streamlit/
+
+# IDEs and OS
+.vscode/
+.idea/
+.DS_Store
+*.swp
